@@ -1,0 +1,6 @@
+pair_id,length_bucket,intent,need,prompt,engines,location,language,notes
+01,short,recommendation,"[buyer need 1]","[4-8 word prompt]","[engine 1; engine 2; engine 3]","[city, country]",en,
+01,long,recommendation,"[buyer need 1]","I'm a [persona] in [location] and need [goal] within [timeline]. My budget is about [amount] and I need [constraint]. Which [providers/products] should I consider, and [follow-up question]?","[engine 1; engine 2; engine 3]","[city, country]",en,
+01,medium,recommendation,"[buyer need 1]","[optional 10-15 word prompt with one or two constraints]","[engine 1; engine 2; engine 3]","[city, country]",en,optional
+02,short,cost,"[buyer need 2]","[4-8 word prompt]","[engine 1; engine 2; engine 3]","[city, country]",en,
+02,long,cost,"[buyer need 2]","[40-60 word first-person version]","[engine 1; engine 2; engine 3]","[city, country]",en,
